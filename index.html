@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OffshoringSucks: Public records on who's sending U.S. jobs overseas</title>
+  <meta name="description" content="Company-by-company scorecards built only from public records: WARN notices, SEC filings, visa filings and overseas moves. Plus companies with U.S.-based customer support.">
+  <link rel="canonical" href="https://offshoringsucks.com/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <meta property="og:title" content="OffshoringSucks: Public records on who&#x27;s sending U.S. jobs overseas">
+  <meta property="og:description" content="Company-by-company scorecards built only from public records: WARN notices, SEC filings, visa filings and overseas moves. Plus companies with U.S.-based customer support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offshoringsucks.com/">
+  <meta property="og:site_name" content="OffshoringSucks">
+  <meta property="og:image" content="https://offshoringsucks.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OffshoringSucks: Laid off here. Hired over there. Check the record. Public-records tracker of WARN notices, SEC filings and DOL records.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OffshoringSucks: Public records on who&#x27;s sending U.S. jobs overseas">
+  <meta name="twitter:description" content="Company-by-company scorecards built only from public records: WARN notices, SEC filings, visa filings and overseas moves. Plus companies with U.S.-based customer support.">
+  <meta name="twitter:image" content="https://offshoringsucks.com/og-image.png">
+  <meta name="twitter:image:alt" content="OffshoringSucks: Laid off here. Hired over there. Check the record. Public-records tracker of WARN notices, SEC filings and DOL records.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "OffshoringSucks",
+    "url": "https://offshoringsucks.com/",
+    "description": "Company-by-company scorecards built only from public records: WARN notices, SEC filings, visa filings and overseas moves. Plus companies with U.S.-based customer support.",
+    "image": "https://offshoringsucks.com/og-image.png",
+    "publisher": {
+      "@type": "Organization",
+      "name": "OffshoringSucks",
+      "email": "hello@azbotsmith.com"
+    }
+  }
+  </script>
+</head>
+<body data-evidence-panel="on">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="index.html" aria-label="OffshoringSucks home">Offshoring<span>Sucks</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="#tracker" aria-current="page">The Tracker</a></li>
+          <li><a href="#switch">Switch Your Money</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="kicker">Public records. No spin.</p>
+        <h1 id="hero-title">Laid off here. Hired over there.<br>Check the record.</h1>
+        <p class="lede">Every claim on this site links to a government filing, a state layoff notice, or the company's own report. If it isn't on the record, it isn't on the site.</p>
+        <p class="hero-actions">
+          <a class="btn btn-primary" href="#tracker">Look up a company</a>
+          <a class="btn btn-ghost" href="#switch">Find U.S.-based support</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="tracker" class="section" aria-labelledby="tracker-title">
+      <div class="wrap">
+        <h2 id="tracker-title">The Tracker</h2>
+        <p class="section-intro">Scorecards for companies with U.S. layoffs, WARN notices, visa filings and overseas moves on the public record. Open a card to see each source.</p>
+        <form class="filters" role="search" aria-label="Filter companies" onsubmit="return false">
+          <div class="field">
+            <label for="q">Search companies</label>
+            <input id="q" type="search" placeholder="e.g. Kroger" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="industry">Industry</label>
+            <select id="industry"><option value="">All industries</option></select>
+          </div>
+          <div class="field">
+            <label for="flag">Record type</label>
+            <select id="flag"><option value="">Any record type</option></select>
+          </div>
+        </form>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <ul id="company-list" class="card-grid"></ul>
+      </div>
+    </section>
+
+    <section id="switch" class="section section-alt" aria-labelledby="switch-title">
+      <div class="wrap">
+        <h2 id="switch-title">Switch Your Money</h2>
+        <p class="section-intro">Companies whose own websites say their customer support is based in the U.S. Each listing links to the provider's statement and says exactly which support channel it covers. These are directory listings, not endorsements or financial advice.</p>
+        <div class="field field-inline">
+          <label for="alt-category">Category</label>
+          <select id="alt-category"><option value="">All categories</option></select>
+        </div>
+        <p id="alt-count" class="result-count" aria-live="polite"></p>
+        <ul id="alt-list" class="alt-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fair-title">
+      <div class="wrap narrow">
+        <h2 id="fair-title">How we keep it fair</h2>
+        <ul class="ticks">
+          <li><strong>Primary sources only.</strong> State WARN notices, DOL disclosure files and releases, SEC filings, and the company's own announcements.</li>
+          <li><strong>The record speaks for itself.</strong> We quote filings as written. A layoff and an overseas move at the same company are shown as separate facts unless a record links them.</li>
+          <li><strong>Announced is not done.</strong> Plans, such as a promised return of customer service to the U.S., are labelled as announced until a record shows they happened.</li>
+          <li><strong>Support location, not product origin.</strong> A U.S.-based support listing says where a company's support team is, not where its products are made.</li>
+          <li><strong>Wrong? Tell us.</strong> Send a correction with a source and we'll check it.</li>
+        </ul>
+        <p><a href="methodology.html">Read the full methodology →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-head">
+      <h2 id="detail-title"></h2>
+      <button type="button" class="close" id="detail-close" aria-label="Close">×</button>
+    </div>
+    <div id="detail-body"></div>
+  </dialog>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>OffshoringSucks is a public-records project by Donovan Williams, Mesa, Arizona.</p>
+      <p><a href="methodology.html">Methodology</a> · <a href="mailto:hello@azbotsmith.com?subject=OffshoringSucks%20correction">Request a correction</a> · <a href="mailto:hello@azbotsmith.com?subject=OffshoringSucks%20tip">Send a tip</a></p>
+      <p class="small">Nothing on this site is legal or financial advice. Facts are drawn from public records; follow each link to read the original.</p>
+    </div>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+{
+  "schema_version": "0.1",
+  "last_updated": "2026-12-21",
+  "kind_values": {
+    "sec_restructuring": "SEC filing: restructuring / severance costs",
+    "headcount": "Company or parent report: headcount",
+    "warn": "State WARN notice",
+    "federal_action": "Federal agency action",
+    "visa_filings": "Visa / labor certification filings (as described by a government source)",
+    "layoffs": "U.S. layoffs (as described by a government source)",
+    "service_move": "Customer service location: announced move"
+  },
+  "companies": [
+    {
+      "id": "t-mobile",
+      "display_name": "T-Mobile US",
+      "ticker": "TMUS",
+      "industry": "Telecom",
+      "legal_entities": [
+        {
+          "id": "t-mobile-us-inc",
+          "name": "T-Mobile US, Inc.",
+          "role": "SEC registrant"
+        },
+        {
+          "id": "t-mobile-usa-inc",
+          "name": "T-Mobile USA, Inc.",
+          "role": "Employer named on Washington WARN notices"
+        },
+        {
+          "id": "deutsche-telekom-ag",
+          "name": "Deutsche Telekom AG",
+          "role": "Parent company; reports United States operating segment headcount"
+        }
+      ],
+      "summary_claim_ids": [
+        "tmus-severance",
+        "tmus-warn-wa-jan",
+        "tmus-warn-wa-aug",
+        "tmus-us-fte-q3"
+      ],
+      "claims": [
+        {
+          "event_date": null,
+          "published_on": "2026-10-28",
+          "period_start": null,
+          "period_end": "2026-09-30",
+          "geography": "United States",
+          "unit": "USD millions",
+          "value": 531,
+          "source_locator": "Note 15, Restructuring Costs, 2025-2026 Workforce Transformation table (Q3 2026 Form 10-Q, filed Oct 28, 2026). The same $531 million incurred-to-date figure appears in the Q2 2026 Form 10-Q.",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "tmus-severance",
+          "kind": "sec_restructuring",
+          "entity_id": "t-mobile-us-inc",
+          "statement": "T-Mobile US reports $531 million in severance costs incurred to date under its \"2025-2026 Workforce Transformation\", including $141 million in the first half of 2026.",
+          "source_type": "SEC 10-Q",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000129/tmus-20260930.htm"
+        },
+        {
+          "event_date": "2026-04-02",
+          "published_on": "2026-01-30",
+          "period_start": null,
+          "period_end": null,
+          "geography": "Washington",
+          "unit": "employees",
+          "value": 393,
+          "source_locator": "Page 1, notice letter",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "noticed",
+          "correction_of": null,
+          "id": "tmus-warn-wa-jan",
+          "kind": "warn",
+          "entity_id": "t-mobile-usa-inc",
+          "statement": "Washington WARN notice dated Jan 30, 2026 (received by the state Feb 2, 2026): T-Mobile USA, Inc. reported a layoff of 393 employees at Washington locations, with an estimated first separation date of April 2, 2026. The notice says the layoffs \"are not due to relocation or contracting out\".",
+          "source_type": "State WARN notice (Washington ESD)",
+          "source_url": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=43663560-de95-4f46-ba34-5ee4fc3e0e88.pdf",
+          "warn": {
+            "issuing_agency": "Washington Employment Security Department",
+            "state": "WA",
+            "notice_id": "43663560-de95-4f46-ba34-5ee4fc3e0e88",
+            "employer_as_reported": "T-Mobile USA, Inc.",
+            "worksite_city": "Multiple Washington locations (Bellevue HQ and others)",
+            "worksite_state": "WA",
+            "date_received": "2026-02-02",
+            "effective_start": "2026-04-02",
+            "effective_end": null,
+            "workers_reported": 393,
+            "workers_new": null,
+            "notice_type": "layoff",
+            "reason_as_reported": "changing business needs; \"not due to relocation or contracting out employer operations or employee positions\"",
+            "supersedes_notice_id": null
+          }
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-08-21",
+          "period_start": "2026-09-21",
+          "period_end": "2026-11-18",
+          "geography": "Washington",
+          "unit": "employees",
+          "value": 63,
+          "source_locator": "Job-title tables: Total 63 (not previously reported) and Total 14 (previously reported)",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "noticed",
+          "correction_of": null,
+          "id": "tmus-warn-wa-aug",
+          "kind": "warn",
+          "entity_id": "t-mobile-usa-inc",
+          "statement": "Washington WARN notice dated Aug 21, 2026 (received Aug 26, 2026): T-Mobile USA, Inc. listed 63 affected employees not previously reported, plus 14 who were previously reported and whose separation dates were deferred (77 in total). Separations were expected between Sept 21 and Nov 18, 2026. The notice says \"a subset of the layoffs are due to relocation\" but does not name a destination.",
+          "source_type": "State WARN notice (Washington ESD)",
+          "source_url": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=0afed7be-f98c-4298-97b8-8b1e8a86c362.pdf",
+          "warn": {
+            "issuing_agency": "Washington Employment Security Department",
+            "state": "WA",
+            "notice_id": "0afed7be-f98c-4298-97b8-8b1e8a86c362",
+            "employer_as_reported": "T-Mobile USA, Inc.",
+            "worksite_city": "Multiple Washington locations",
+            "worksite_state": "WA",
+            "date_received": "2026-08-26",
+            "effective_start": "2026-09-21",
+            "effective_end": "2026-11-18",
+            "workers_reported": 77,
+            "workers_new": 63,
+            "notice_type": "layoff (some locations closing)",
+            "reason_as_reported": "changing business needs; \"A subset of the layoffs are due to relocation\"",
+            "supersedes_notice_id": null
+          }
+        },
+        {
+          "event_date": null,
+          "published_on": null,
+          "period_start": "2025-12-31",
+          "period_end": "2026-09-30",
+          "geography": "United States",
+          "unit": "FTE (net change)",
+          "value": -5812,
+          "source_locator": "Page 19, \"Headcount development\" table, United States row",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "tmus-us-fte-q3",
+          "kind": "headcount",
+          "entity_id": "deutsche-telekom-ag",
+          "statement": "Deutsche Telekom's Q3 2026 interim report shows full-time equivalent employees in its United States operating segment falling from 70,036 (Dec 31, 2025) to 64,224 (Sept 30, 2026), a net change of 5,812. This is a net headcount change, not a layoff count.",
+          "source_type": "Parent company interim report",
+          "source_url": "https://report.telekom.com/interim-report-q3-2026/_assets/downloads/cmr-management-report-dtag-ir326.pdf"
+        }
+      ],
+      "company_response": null,
+      "entity_verification": {
+        "legal_name": "T-Mobile US, Inc.",
+        "legal_name_source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm",
+        "legal_name_source_locator": "Form 10-K cover: \"(Exact name of registrant as specified in its charter)\"",
+        "sec_cik": "0001283699",
+        "sec_cik_sources": [
+          "https://www.sec.gov/files/company_tickers.json",
+          "https://data.sec.gov/submissions/CIK0001283699.json"
+        ],
+        "sec_edgar_name": "T-MOBILE US, INC.",
+        "related_entities": [
+          {
+            "name": "T-Mobile USA, Inc.",
+            "sec_cik": "0001578078",
+            "relationship": "Separate SEC filer named as the employer on the Washington WARN notices. Linked here by the reviewed entity list, not by name similarity."
+          },
+          {
+            "name": "Deutsche Telekom AG",
+            "sec_cik": null,
+            "relationship": "Parent company; publishes the United States operating segment headcount."
+          }
+        ],
+        "match_method": "reviewed_legal_entity_and_sec_cik",
+        "sources_checked": [
+          {
+            "source": "SEC EDGAR company records and Form 10-K cover",
+            "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm",
+            "result": "Legal name and CIK confirmed.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Washington Employment Security Department WARN notices",
+            "url": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=43663560-de95-4f46-ba34-5ee4fc3e0e88.pdf",
+            "result": "Two Washington notices reviewed and linked below.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Arizona DES WARN list (AZ Job Connection)",
+            "url": "https://www.azjobconnection.gov/search/warn_lookups",
+            "result": "Arizona DES WARN list (AZ Job Connection): not retrieved. Automated requests were refused (HTTP 403) and the page reader returned the unfiltered list, so no Arizona WARN result is recorded either way.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "U.S. Department of Labor newsroom",
+            "result": "No DOL release specific to this entity reviewed in this build.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "OSHA and WHD enforcement data",
+            "result": "OSHA inspection and violation data and DOL Wage and Hour Division enforcement data: not reviewed in this build. No result here means not searched, not a clean record.",
+            "checked_on": "2026-12-21"
+          }
+        ],
+        "last_verified": "2026-12-21"
+      },
+      "workplace_records": {
+        "records": [
+          {
+            "id": "wr-tmus-severance",
+            "claim_id": "tmus-severance",
+            "agency_or_source": "SEC EDGAR (T-Mobile US quarterly report)",
+            "record_type": "SEC quarterly report (10-Q)",
+            "record_date": "2026-10-28",
+            "entity_named_on_record": "T-Mobile US, Inc.",
+            "summary": "T-Mobile US reports $531 million in severance costs incurred to date under its \"2025-2026 Workforce Transformation\", including $141 million in the first half of 2026.",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000129/tmus-20260930.htm",
+            "source_locator": "Note 15, Restructuring Costs, 2025-2026 Workforce Transformation table (Q3 2026 Form 10-Q, filed Oct 28, 2026). The same $531 million incurred-to-date figure appears in the Q2 2026 Form 10-Q.",
+            "outcome_status": "reported",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-tmus-warn-wa-jan",
+            "claim_id": "tmus-warn-wa-jan",
+            "agency_or_source": "Washington Employment Security Department",
+            "record_type": "State WARN notice",
+            "record_date": "2026-01-30",
+            "entity_named_on_record": "T-Mobile USA, Inc.",
+            "summary": "Washington WARN notice dated Jan 30, 2026 (received by the state Feb 2, 2026): T-Mobile USA, Inc. reported a layoff of 393 employees at Washington locations, with an estimated first separation date of April 2, 2026. The notice says the layoffs \"are not due to relocation or contracting out\".",
+            "source_url": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=43663560-de95-4f46-ba34-5ee4fc3e0e88.pdf",
+            "source_locator": "Page 1, notice letter",
+            "outcome_status": "noticed",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-tmus-warn-wa-aug",
+            "claim_id": "tmus-warn-wa-aug",
+            "agency_or_source": "Washington Employment Security Department",
+            "record_type": "State WARN notice",
+            "record_date": "2026-08-21",
+            "entity_named_on_record": "T-Mobile USA, Inc.",
+            "summary": "Washington WARN notice dated Aug 21, 2026 (received Aug 26, 2026): T-Mobile USA, Inc. listed 63 affected employees not previously reported, plus 14 who were previously reported and whose separation dates were deferred (77 in total). Separations were expected between Sept 21 and Nov 18, 2026. The notice says \"a subset of the layoffs are due to relocation\" but does not name a destination.",
+            "source_url": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=0afed7be-f98c-4298-97b8-8b1e8a86c362.pdf",
+            "source_locator": "Job-title tables: Total 63 (not previously reported) and Total 14 (previously reported)",
+            "outcome_status": "noticed",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-tmus-us-fte-q3",
+            "claim_id": "tmus-us-fte-q3",
+            "agency_or_source": "Deutsche Telekom investor reports",
+            "record_type": "Parent company interim report",
+            "record_date": null,
+            "entity_named_on_record": "Deutsche Telekom AG",
+            "summary": "Deutsche Telekom's Q3 2026 interim report shows full-time equivalent employees in its United States operating segment falling from 70,036 (Dec 31, 2025) to 64,224 (Sept 30, 2026), a net change of 5,812. This is a net headcount change, not a layoff count.",
+            "source_url": "https://report.telekom.com/interim-report-q3-2026/_assets/downloads/cmr-management-report-dtag-ir326.pdf",
+            "source_locator": "Page 19, \"Headcount development\" table, United States row",
+            "outcome_status": "reported",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kroger",
+      "display_name": "The Kroger Co.",
+      "ticker": "KR",
+      "industry": "Grocery & Retail",
+      "legal_entities": [
+        {
+          "id": "kroger-co",
+          "name": "The Kroger Co.",
+          "role": "Employer named by DOL"
+        }
+      ],
+      "summary_claim_ids": [
+        "kr-perm-suspension",
+        "kr-3000"
+      ],
+      "claims": [
+        {
+          "event_date": "2026-12-10",
+          "published_on": "2026-12-10",
+          "period_start": null,
+          "period_end": null,
+          "geography": "United States",
+          "unit": null,
+          "value": null,
+          "source_locator": "Opening paragraph",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "under_investigation",
+          "correction_of": null,
+          "id": "kr-perm-suspension",
+          "kind": "federal_action",
+          "entity_id": "kroger-co",
+          "statement": "On Dec 10, 2026, the U.S. Department of Labor suspended processing of Kroger's PERM (green-card labor certification) applications, citing ongoing investigations related to wage payments and potential misrepresentation, fraud and abuse in Kroger's use of foreign labor programs. DOL has not announced a finding of violation.",
+          "source_type": "U.S. Department of Labor news release",
+          "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0"
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-12-10",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "geography": "United States",
+          "unit": null,
+          "value": null,
+          "source_locator": "Second paragraph",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "under_investigation",
+          "correction_of": null,
+          "id": "kr-perm-attestation",
+          "kind": "visa_filings",
+          "entity_id": "kroger-co",
+          "statement": "According to DOL, after multiple rounds of layoffs in 2025 across its corporate, technology and data analytics operations, Kroger filed PERM applications for software development, infrastructure engineering and application performance optimization positions and attested that no relevant layoffs of similarly employed U.S. workers had occurred.",
+          "source_type": "U.S. Department of Labor news release",
+          "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0"
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-12-10",
+          "period_start": null,
+          "period_end": null,
+          "geography": "United States",
+          "unit": null,
+          "value": null,
+          "source_locator": "Second paragraph",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "kr-lca",
+          "kind": "visa_filings",
+          "entity_id": "kroger-co",
+          "statement": "According to DOL, Kroger also continued to file hundreds of Labor Condition Applications for H-1B visas.",
+          "source_type": "U.S. Department of Labor news release",
+          "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0"
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-12-10",
+          "period_start": null,
+          "period_end": null,
+          "geography": "United States",
+          "unit": "workers (planned over three years)",
+          "value": 3000,
+          "source_locator": "Third paragraph",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "announced",
+          "correction_of": null,
+          "id": "kr-3000",
+          "kind": "layoffs",
+          "entity_id": "kroger-co",
+          "statement": "According to DOL, Kroger began new layoffs in November 2026 after announcing plans to shift capabilities overseas; the layoffs involve a reduction of 3,000 workers over three years.",
+          "source_type": "U.S. Department of Labor news release",
+          "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0"
+        }
+      ],
+      "company_response": null,
+      "entity_verification": {
+        "legal_name": "The Kroger Co.",
+        "legal_name_source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+        "legal_name_source_locator": "Form 10-K cover: \"(Exact name of registrant as specified in its charter)\"",
+        "sec_cik": "0000056873",
+        "sec_cik_sources": [
+          "https://www.sec.gov/files/company_tickers.json",
+          "https://data.sec.gov/submissions/CIK0000056873.json"
+        ],
+        "sec_edgar_name": "KROGER CO",
+        "related_entities": [],
+        "match_method": "reviewed_legal_entity_and_sec_cik",
+        "sources_checked": [
+          {
+            "source": "SEC EDGAR company records and Form 10-K cover",
+            "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+            "result": "Legal name and CIK confirmed.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Washington and other state WARN notices",
+            "result": "No state WARN notice reviewed for this entity in this build.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Arizona DES WARN list (AZ Job Connection)",
+            "url": "https://www.azjobconnection.gov/search/warn_lookups",
+            "result": "Arizona DES WARN list (AZ Job Connection): not retrieved. Automated requests were refused (HTTP 403) and the page reader returned the unfiltered list, so no Arizona WARN result is recorded either way.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "U.S. Department of Labor newsroom",
+            "url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+            "result": "Dec 10, 2026 release reviewed and linked below.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "OSHA and WHD enforcement data",
+            "result": "OSHA inspection and violation data and DOL Wage and Hour Division enforcement data: not reviewed in this build. No result here means not searched, not a clean record.",
+            "checked_on": "2026-12-21"
+          }
+        ],
+        "last_verified": "2026-12-21"
+      },
+      "workplace_records": {
+        "records": [
+          {
+            "id": "wr-kr-perm-suspension",
+            "claim_id": "kr-perm-suspension",
+            "agency_or_source": "U.S. Department of Labor",
+            "record_type": "Federal agency action",
+            "record_date": "2026-12-10",
+            "entity_named_on_record": "The Kroger Co.",
+            "summary": "On Dec 10, 2026, the U.S. Department of Labor suspended processing of Kroger's PERM (green-card labor certification) applications, citing ongoing investigations related to wage payments and potential misrepresentation, fraud and abuse in Kroger's use of foreign labor programs. DOL has not announced a finding of violation.",
+            "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+            "source_locator": "Opening paragraph",
+            "outcome_status": "under_investigation",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-kr-perm-attestation",
+            "claim_id": "kr-perm-attestation",
+            "agency_or_source": "U.S. Department of Labor",
+            "record_type": "Federal agency statement on visa filings",
+            "record_date": "2026-12-10",
+            "entity_named_on_record": "The Kroger Co.",
+            "summary": "According to DOL, after multiple rounds of layoffs in 2025 across its corporate, technology and data analytics operations, Kroger filed PERM applications for software development, infrastructure engineering and application performance optimization positions and attested that no relevant layoffs of similarly employed U.S. workers had occurred.",
+            "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+            "source_locator": "Second paragraph",
+            "outcome_status": "under_investigation",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-kr-lca",
+            "claim_id": "kr-lca",
+            "agency_or_source": "U.S. Department of Labor",
+            "record_type": "Federal agency statement on visa filings",
+            "record_date": "2026-12-10",
+            "entity_named_on_record": "The Kroger Co.",
+            "summary": "According to DOL, Kroger also continued to file hundreds of Labor Condition Applications for H-1B visas.",
+            "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+            "source_locator": "Second paragraph",
+            "outcome_status": "reported",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "id": "wr-kr-3000",
+            "claim_id": "kr-3000",
+            "agency_or_source": "U.S. Department of Labor",
+            "record_type": "Federal agency statement on layoffs",
+            "record_date": "2026-12-10",
+            "entity_named_on_record": "The Kroger Co.",
+            "summary": "According to DOL, Kroger began new layoffs in November 2026 after announcing plans to shift capabilities overseas; the layoffs involve a reduction of 3,000 workers over three years.",
+            "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+            "source_locator": "Third paragraph",
+            "outcome_status": "announced",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "charter-cox",
+      "display_name": "Charter Communications (Spectrum) / legacy Cox",
+      "ticker": "CHTR",
+      "industry": "Telecom",
+      "legal_entities": [
+        {
+          "id": "charter-communications",
+          "name": "Charter Communications, Inc.",
+          "role": "Acquirer"
+        },
+        {
+          "id": "cox-communications",
+          "name": "Cox Communications",
+          "role": "Acquired business; legacy customer accounts"
+        }
+      ],
+      "summary_claim_ids": [
+        "charter-cox-service-return"
+      ],
+      "claims": [
+        {
+          "event_date": "2026-08-20",
+          "published_on": "2026-08-20",
+          "period_start": null,
+          "period_end": null,
+          "geography": "United States",
+          "unit": null,
+          "value": null,
+          "source_locator": "\"over the next 18 months Spectrum will apply its sales and service workforce model to Cox markets, and will fully return Cox's customer service function to the U.S.\" Also: Sept 16, 2026 rollout release (\"will fully return ... over the next 18 months\") and Dec 15, 2026 notice footnote (\"it will fully return legacy Cox's customer service function to the U.S.\").",
+          "checked_on": "2026-12-21",
+          "review_status": "approved",
+          "outcome_status": "announced",
+          "correction_of": null,
+          "id": "charter-cox-service-return",
+          "kind": "service_move",
+          "entity_id": "charter-communications",
+          "statement": "When its Cox transaction closed on Aug 20, 2026, Charter said that over the next 18 months Spectrum would fully return Cox's customer service function to the U.S. Charter's Sept 16 and Dec 15, 2026 releases still describe this as a plan. It is an announced move, not a completed return, and says nothing about where any individual legacy Cox account is supported.",
+          "source_type": "Company newsroom",
+          "source_url": "https://corporate.charter.com/newsroom/charter-and-cox-communications-complete-transaction"
+        }
+      ],
+      "company_response": null,
+      "entity_verification": {
+        "legal_name": "Charter Communications, Inc.",
+        "legal_name_source_url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm",
+        "legal_name_source_locator": "Form 10-K cover: \"(Exact name of registrant as specified in its charter)\"",
+        "sec_cik": "0001091667",
+        "sec_cik_sources": [
+          "https://www.sec.gov/files/company_tickers.json",
+          "https://data.sec.gov/submissions/CIK0001091667.json"
+        ],
+        "sec_edgar_name": "CHARTER COMMUNICATIONS, INC. /MO/",
+        "related_entities": [
+          {
+            "name": "Cox Communications",
+            "sec_cik": null,
+            "relationship": "Acquired business whose legacy customer accounts are the subject of the announced customer-service move. Not matched to any SEC CIK in this build."
+          }
+        ],
+        "match_method": "reviewed_legal_entity_and_sec_cik",
+        "sources_checked": [
+          {
+            "source": "SEC EDGAR company records and Form 10-K cover",
+            "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm",
+            "result": "Legal name and CIK confirmed.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Washington and other state WARN notices",
+            "result": "No state WARN notice reviewed for this entity in this build.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "Arizona DES WARN list (AZ Job Connection)",
+            "url": "https://www.azjobconnection.gov/search/warn_lookups",
+            "result": "Arizona DES WARN list (AZ Job Connection): not retrieved. Automated requests were refused (HTTP 403) and the page reader returned the unfiltered list, so no Arizona WARN result is recorded either way.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "U.S. Department of Labor newsroom",
+            "result": "No DOL release specific to this entity reviewed in this build.",
+            "checked_on": "2026-12-21"
+          },
+          {
+            "source": "OSHA and WHD enforcement data",
+            "result": "OSHA inspection and violation data and DOL Wage and Hour Division enforcement data: not reviewed in this build. No result here means not searched, not a clean record.",
+            "checked_on": "2026-12-21"
+          }
+        ],
+        "last_verified": "2026-12-21"
+      },
+      "workplace_records": {
+        "records": [
+          {
+            "id": "wr-charter-cox-service-return",
+            "claim_id": "charter-cox-service-return",
+            "agency_or_source": "Charter Communications newsroom",
+            "record_type": "Company announcement",
+            "record_date": "2026-08-20",
+            "entity_named_on_record": "Charter Communications, Inc.",
+            "summary": "When its Cox transaction closed on Aug 20, 2026, Charter said that over the next 18 months Spectrum would fully return Cox's customer service function to the U.S. Charter's Sept 16 and Dec 15, 2026 releases still describe this as a plan. It is an announced move, not a completed return, and says nothing about where any individual legacy Cox account is supported.",
+            "source_url": "https://corporate.charter.com/newsroom/charter-and-cox-communications-complete-transaction",
+            "source_locator": "\"over the next 18 months Spectrum will apply its sales and service workforce model to Cox markets, and will fully return Cox's customer service function to the U.S.\" Also: Sept 16, 2026 rollout release (\"will fully return ... over the next 18 months\") and Dec 15, 2026 notice footnote (\"it will fully return legacy Cox's customer service function to the U.S.\").",
+            "outcome_status": "announced",
+            "review_status": "approved",
+            "checked_on": "2026-12-21"
+          }
+        ]
+      }
+    }
+  ]
+}
